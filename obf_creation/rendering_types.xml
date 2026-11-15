@@ -5962,6 +5962,7 @@
 		<entity_convert pattern="tag_transform" from_tag="socket:type1_combo" if_not_tag1="socket:type1_combo" if_not_value1="0" if_not_tag2="socket:type1_combo" if_not_value2="no" to_tag1="socket:type1_combo" to_tag2="osmand_socket_type1_combo" to_value2="yes" map="no" routing="no"/>
 		<entity_convert pattern="tag_transform" from_tag="socket:type2" if_not_tag1="socket:type2" if_not_value1="0" if_not_tag2="socket:type2" if_not_value2="no" to_tag1="socket:type2" to_tag2="osmand_socket_type2" to_value2="yes" map="no" routing="no"/>
 		<entity_convert pattern="tag_transform" from_tag="socket:type2_combo" if_not_tag1="socket:type2_combo" if_not_value1="0" if_not_tag2="socket:type2_combo" if_not_value2="no" to_tag1="socket:type2_combo" to_tag2="osmand_socket_type2_combo" to_value2="yes" map="no" routing="no"/>
+		<entity_convert pattern="tag_transform" from_tag="socket:type2_cable" if_not_tag1="socket:type2_cable" if_not_value1="0" if_not_tag2="socket:type2_cable" if_not_value2="no" to_tag1="socket:type2_cable" to_tag2="osmand_socket_type2_cable" to_value2="yes" map="no" routing="no"/>
 		<entity_convert pattern="tag_transform" from_tag="socket:type3a" if_not_tag1="socket:type3a" if_not_value1="0" if_not_tag2="socket:type3a" if_not_value2="no" to_tag1="socket:type3a" to_tag2="osmand_socket_type3a" to_value2="yes" map="no" routing="no"/>
 		<entity_convert pattern="tag_transform" from_tag="socket:type3c" if_not_tag1="socket:type3c" if_not_value1="0" if_not_tag2="socket:type3c" if_not_value2="no" to_tag1="socket:type3c" to_tag2="osmand_socket_type3c" to_value2="yes" map="no" routing="no"/>
 		<entity_convert pattern="tag_transform" from_tag="socket:typee" if_not_tag1="socket:typee" if_not_value1="0" if_not_tag2="socket:typee" if_not_value2="no" to_tag1="socket:typee" to_tag2="osmand_socket_typee" to_value2="yes" map="no" routing="no"/>
@@ -6505,6 +6506,7 @@
 		<entity_convert pattern="tag_transform" from_tag="admin_level" if_tag1="amenity" if_value1="place_of_worship"/>
 		<entity_convert pattern="tag_transform" from_tag="admin_level" if_tag1="building" poi="no"/>
 		<entity_convert pattern="tag_transform" from_tag="admin_level" if_tag1="natural" if_value1="wood" poi="no"/>
+		<entity_convert pattern="tag_transform" from_tag="admin_level" if_tag1="boundary" if_value1="religious_administration" poi="no"/>
 		<type tag="boundary" value="civil" minzoom="6" />
 		<type tag="boundary" value="political" minzoom="6" />
 		<type tag="boundary" value="maritime" minzoom="6" />
@@ -7034,7 +7036,7 @@
 		<type tag="seamark:type" value="turning_basin" minzoom="13" nameTags="seamark:name"/>
 		<type tag="seamark:type" value="wall" minzoom="14"/>
 		<type tag="seamark:type" value="waterfall" minzoom="14" nameTags="seamark:name,height"/>
-		<type tag="seamark:type" value="waterway_gauge" minzoom="14" nameTags="seamark:name"/>
+		<type tag="seamark:type" value="waterway_gauge" minzoom="14" nameTags="seamark:name" order="45"/>
 		<type tag="seamark:type" value="wreck" minzoom="14" nameTags="seamark:name"/>
 
 		<type tag="seamark:buoy_lateral:shape" minzoom="11" additional="true"/>
