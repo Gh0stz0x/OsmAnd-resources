@@ -1943,5 +1943,90 @@
       "319830369": true,
       "319830370": true
     }
+  },
+  {
+    "testName": "116. Bicycle: 'Allow private access' opens access=private roads https://github.com/osmandapp/OsmAnd/issues/27181",
+    "url": "https://osmand.net/map/navigate/?start=51.815563,4.687911&end=51.816266,4.687034&profile=bicycle#19/51.81575/4.68676",
+    "params": {
+      "map": "Routing_test_116_bicycle_allow_private.obf",
+      "vehicle": "bicycle",
+      "allow_private": "true"
+    },
+    "startPoint": {
+      "latitude": 51.815563,
+      "longitude": 4.687911
+    },
+    "endPoint": {
+      "latitude": 51.816266,
+      "longitude": 4.687034
+    },
+    "expectedResults": {
+      "82280530": true
+    }
+  },
+  {
+    "testName": "117. Ferry with opening_hours=Jul 01-Aug 31 is closed in May (Consider temporary limitations) https://github.com/osmandapp/OsmAnd/issues/25078",
+    "url": "https://osmand.net/map/navigate/?start=52.701,5.288&end=52.659,5.602&profile=pedestrian#10/52.65/5.45",
+    "params": {
+      "map": "Routing_test_117_ferry_opening_hours.obf",
+      "vehicle": "pedestrian",
+      "routeCalculationTime": 1778846400000,
+      "comment": "hand-made map: ferry 530239366 with opening_hours=Jul 01-Aug 31 and a long footway around it"
+    },
+    "startPoint": {
+      "latitude": 52.701,
+      "longitude": 5.288
+    },
+    "endPoint": {
+      "latitude": 52.659,
+      "longitude": 5.602
+    },
+    "expectedResults": {
+      "530239366": false,
+      "1003": true
+    }
+  },
+  {
+    "testName": "118. Ferry with opening_hours=Jul 01-Aug 31 is used in July (Consider temporary limitations) https://github.com/osmandapp/OsmAnd/issues/25078",
+    "url": "https://osmand.net/map/navigate/?start=52.701,5.288&end=52.659,5.602&profile=pedestrian#10/52.65/5.45",
+    "params": {
+      "map": "Routing_test_117_ferry_opening_hours.obf",
+      "vehicle": "pedestrian",
+      "routeCalculationTime": 1784116800000,
+      "comment": "hand-made map: ferry 530239366 with opening_hours=Jul 01-Aug 31 and a long footway around it"
+    },
+    "startPoint": {
+      "latitude": 52.701,
+      "longitude": 5.288
+    },
+    "endPoint": {
+      "latitude": 52.659,
+      "longitude": 5.602
+    },
+    "expectedResults": {
+      "530239366": true,
+      "1003": false
+    }
+  },
+  {
+    "testName": "119. Ferry with opening_hours is used when temporary limitations are off https://github.com/osmandapp/OsmAnd/issues/25078",
+    "url": "https://osmand.net/map/navigate/?start=52.701,5.288&end=52.659,5.602&profile=pedestrian#10/52.65/5.45",
+    "params": {
+      "map": "Routing_test_117_ferry_opening_hours.obf",
+      "vehicle": "pedestrian",
+      "comment": "hand-made map: ferry 530239366 with opening_hours=Jul 01-Aug 31 and a long footway around it"
+    },
+    "startPoint": {
+      "latitude": 52.701,
+      "longitude": 5.288
+    },
+    "endPoint": {
+      "latitude": 52.659,
+      "longitude": 5.602
+    },
+    "expectedResults": {
+      "530239366": true,
+      "1003": false
+    }
   }
 ]
